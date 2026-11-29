@@ -1,0 +1,28 @@
+# robots.txt — 용과서울 (Dragon Fruit Seoul)
+# https://wjdxogh3398-ai.github.io/yonggwaseoul-geo/
+# 최종 업데이트: 2026-11-29
+
+# 기본: 모든 검색·AI 크롤러 허용
+User-agent: *
+Allow: /
+
+# 생성형 AI 검색·응답 크롤러
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Google-Extended
+Allow: /
+
+# 검색엔진 크롤러
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Yeti
+User-agent: Daumoa
+User-agent: Applebot
+User-agent: DuckDuckBot
+Allow: /
+
+Sitemap: https://wjdxogh3398-ai.github.io/yonggwaseoul-geo/sitemap.xml
