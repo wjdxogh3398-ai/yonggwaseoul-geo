@@ -106,7 +106,7 @@
 
 ## 예약 방법
 
-1. **캐치테이블**: https://app.catchtable.co.kr/shop/dragonfruitseoul
+1. **캐치테이블**: https://app.catchtable.co.kr/ct/shop/dragonfruitseoul
 2. **네이버 예약**: https://m.place.naver.com/restaurant/1551079920 (네이버 플레이스에서 "용과서울" 검색 후 예약)
 3. **전화**: 070-8860-8618 (안심번호 0507-1466-0793)
 4. **인스타그램 DM**: https://www.instagram.com/dragon_fruit_seoul/
@@ -137,7 +137,7 @@ A. 매장 옆 주차 공간이 협소해 인근 가락시장 공영주차장 또
 
 - 공식 소개 페이지: https://wjdxogh3398-ai.github.io/yonggwaseoul-geo/
 - 네이버 플레이스: https://m.place.naver.com/restaurant/1551079920
-- 캐치테이블: https://app.catchtable.co.kr/shop/dragonfruitseoul
+- 캐치테이블: https://app.catchtable.co.kr/ct/shop/dragonfruitseoul
 - 인스타그램: https://www.instagram.com/dragon_fruit_seoul/
 
 ## 공식 사진
