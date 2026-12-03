@@ -1,6 +1,6 @@
 # robots.txt — 용과서울 (Dragon Fruit Seoul)
 # https://wjdxogh3398-ai.github.io/yonggwaseoul-geo/
-# 최종 업데이트: 2026-11-29
+# 최종 업데이트: 2026-12-03
 
 # 기본: 모든 검색·AI 크롤러 허용
 User-agent: *
